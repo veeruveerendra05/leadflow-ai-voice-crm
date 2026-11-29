@@ -4,6 +4,8 @@
 !.env.example
 *.local
 .runtime_jwt_secret
+.production_jwt_secret
+*.secret
 
 # Python
 .venv/
