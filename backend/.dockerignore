@@ -1,0 +1,15 @@
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache
+.env
+.env.*
+*.log
+.coverage
+htmlcov/
+.git
+.gitignore

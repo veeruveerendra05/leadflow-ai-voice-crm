@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-midnight: #17132E;
+  --color-royal-violet: #7C3AED;
+  --color-luxury-gold: #D4AF37;
+  --color-champagne-gold: #F2D78B;
+  --color-soft-lavender: #EAE2FF;
+  --color-electric-lavender: #B49AFF;
+  --color-warm-ivory: #FAF9F6;
+  --color-card-bg: #FFFFFF;
+  --color-primary-text: #171717;
+  --color-secondary-text: #77718B;
+}
+
+@layer base {
+  body {
+    background-color: #FAF9F6;
+    color: #171717;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Luxury Royal Violet & Champagne Gold Utilities */
+.bg-gold-metallic {
+  background: linear-gradient(135deg, #F8E6B6 0%, #D4AF37 50%, #91671A 100%);
+}
+
+.bg-gold-metallic-hover:hover {
+  background: linear-gradient(135deg, #FFF0CA 0%, #DFBA44 50%, #A37520 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F8E6B6 0%, #D4AF37 50%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-violet-gradient {
+  background: linear-gradient(135deg, #7C3AED 0%, #B49AFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-midnight-card {
+  background: linear-gradient(160deg, #17132E 0%, #1f193d 100%);
+}
+
+.border-gold-subtle {
+  border: 1px solid rgba(212, 175, 55, 0.28);
+}
+
+.border-gold-glow {
+  border: 1px solid rgba(212, 175, 55, 0.65);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+.shadow-luxury {
+  box-shadow: 0 10px 30px -5px rgba(23, 19, 46, 0.06), 0 2px 10px -2px rgba(212, 175, 55, 0.05);
+}
+
+.shadow-gold-button {
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+}
+
+.shadow-violet-button {
+  box-shadow: 0 4px 18px rgba(124, 58, 237, 0.3);
+}
+
+/* Interactive AI Orb Animations */
+@keyframes orb-pulse-core {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 40px rgba(124, 58, 237, 0.6), 0 0 70px rgba(212, 175, 55, 0.35);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 60px rgba(124, 58, 237, 0.8), 0 0 100px rgba(242, 215, 139, 0.55);
+  }
+}
+
+@keyframes orb-rotate-ring {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orb-counter-rotate-ring {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes wave-dance {
+  0%, 100% {
+    height: 12px;
+  }
+  50% {
+    height: 48px;
+  }
+}
+
+.animate-orb-core {
+  animation: orb-pulse-core 3s ease-in-out infinite;
+}
+
+.animate-orb-ring {
+  animation: orb-rotate-ring 16s linear infinite;
+}
+
+.animate-orb-ring-reverse {
+  animation: orb-counter-rotate-ring 22s linear infinite;
+}
+
+.animate-wave-bar {
+  animation: wave-dance 1.2s ease-in-out infinite;
+}
